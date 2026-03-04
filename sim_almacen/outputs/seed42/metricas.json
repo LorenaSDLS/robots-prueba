@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "tick_final": 10000,
+  "robots": 20,
+  "pedidos_totales": 600,
+  "pedidos_completados": 597,
+  "tiempo_promedio_pedido_ticks": 766.7604690117253,
+  "throughput_pedidos_por_1000_ticks": 59.7,
+  "tiempo_promedio_espera_ticks": 150.65,
+  "utilizacion_promedio": 0.501955,
+  "colisiones_vertice": 0,
+  "intercambios_arista": 0,
+  "deadlock": 0,
+  "eventos_alto": 3013,
+  "distancia_total_celdas": 96781
+}
